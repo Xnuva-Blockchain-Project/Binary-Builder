@@ -4,7 +4,7 @@ Shared cross-platform build, qualification and packaging infrastructure for the 
 
 **Status: design foundation only — not a working or qualified builder.**
 
-Denzuve Transition Release 1 is the intended reference implementation. Subsequent adoption by the ERA, ZUS, HOPE and XNUVA projects requires independent qualification. No consensus, wallet, monetary policy or network activation changes are in scope.
+Denzuve Transition Release 1 is the intended reference implementation. Subsequent adoption by the Aurzola (AUZV), Sestovi (SEZQ), Asveru (ASVR) and Duprezo (DPZE) projects requires independent qualification. No consensus, wallet, monetary policy or network activation changes are in scope.
 
 ## Modules
 
