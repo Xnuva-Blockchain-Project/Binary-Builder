@@ -6,4 +6,4 @@ The core must not contain coin-specific consensus logic. Profiles declare source
 
 Use CMake and existing qualified depends infrastructure. Keep RandomX and localisation pins traceable. Never silently substitute dependencies, disable required tests, modify source or publish artifacts. Build in a disposable directory, without production wallet data or credentials. Separate unsigned reproducible artifacts from signing and publication.
 
-Implementation is deferred to the packaging phase after relevant functional and regression qualification. No production services or coin repositories are modified by this foundation.
+Experimental native Linux implementation begins now against a pinned Denzuve development baseline. Release packaging and approval remain gated by functional and regression qualification. No production services or coin repositories are modified by this foundation.

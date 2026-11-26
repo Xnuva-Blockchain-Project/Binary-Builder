@@ -1,0 +1,31 @@
+{
+  "name": "Denzuve",
+  "ticker": "DZUV",
+  "repository": "https://github.com/Xnuva-Blockchain-Project/Denzuve.git",
+  "commit": "adc7ac500b4025b23b854157d423b8a13b349972",
+  "source_directory": "taox-core",
+  "platform": "linux-x86_64",
+  "cmake_options": [
+    "-DBUILD_GUI=ON",
+    "-DBUILD_TESTS=ON",
+    "-DBUILD_GUI_TESTS=ON",
+    "-DENABLE_WALLET=ON",
+    "-DENABLE_IPC=OFF",
+    "-DTAO_ENABLE_RANDOMX=ON",
+    "-DBUILD_DAEMON=ON",
+    "-DBUILD_CLI=ON",
+    "-DBUILD_WALLET_TOOL=ON",
+    "-DBUILD_TX=ON",
+    "-DBUILD_UTIL=ON"
+  ],
+  "artifacts": [
+    "denzuve",
+    "denzuved",
+    "denzuve-cli",
+    "denzuve-qt",
+    "denzuve-wallet",
+    "denzuve-tx",
+    "denzuve-util"
+  ],
+  "randomx_foundation_commit": "546a21488dc3a03588094b4e9bdff6535534bcef"
+}

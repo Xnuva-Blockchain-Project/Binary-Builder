@@ -2,9 +2,22 @@
 
 Shared cross-platform build, qualification and packaging infrastructure for the XNUVA Blockchain Project.
 
-**Status: design foundation only — not a working or qualified builder.**
+**Status: experimental native Linux build foundation — not qualified.**
 
 Denzuve Transition Release 1 is the intended reference implementation. Subsequent adoption by the Aurzola (AUZV), Sestovi (SEZQ), Asveru (ASVR) and Duprezo (DPZE) projects requires independent qualification. No consensus, wallet, monetary policy or network activation changes are in scope.
+
+## Experimental usage
+
+Requires Python 3, Git, CMake 3.22+, C++20 toolchain and Denzuve's native build dependencies (including Qt 6). The default command only prints a plan:
+
+```sh
+python3 build.py denzuve --workspace /tmp/denzuve-builder-lab --jobs 2
+python3 -m unittest discover -s tests -v
+```
+
+Add `--execute` only on a dedicated development machine with a new workspace. It clones the pinned source, builds and runs CTest; failures stop execution and leave evidence. No production wallets, release publication or node runtime commands are involved. Host dependencies are not yet pinned; full Denzuve compilation has not been verified through this module.
+
+See [technical references](documentation/references.md).
 
 ## Modules
 

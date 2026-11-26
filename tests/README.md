@@ -1,3 +1,3 @@
 # Builder tests
 
-Planned coverage: profile validation, failed-stage propagation, missing artifact detection, integrity mismatch, path safety, reproducibility and release gate enforcement. No tests executed at foundation stage.
+Run `python3 -m unittest discover -s tests -v`. Initial tests cover pin/options, command plan, unknown profile rejection and existing workspace protection. Full failure injection, integrity, reproducibility and release gate qualification remain outstanding.

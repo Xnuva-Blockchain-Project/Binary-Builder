@@ -1,3 +1,3 @@
 # Orchestration
 
-Planned fail-closed lifecycle with isolated workspaces, explicit stages and structured logs. No build engine implemented yet.
+Initial Python runner implements plan-only default, exact source checkout, isolated new workspace, CMake compilation, CTest and artifact hashing. Experimental only; no release approval.
