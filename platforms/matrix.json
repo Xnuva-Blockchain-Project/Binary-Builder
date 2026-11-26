@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "status": "roadmap-not-release-support",
+  "reference_coin": "Denzuve",
+  "targets": [
+    {
+      "id": "linux-x86_64",
+      "status": "experimental-implemented",
+      "notes": "native Linux build; execution not verified",
+      "qualified": false
+    },
+    {
+      "id": "linux-aarch64",
+      "status": "planned-high",
+      "notes": "native or cross build",
+      "qualified": false
+    },
+    {
+      "id": "linux-i686",
+      "status": "investigate",
+      "notes": "RandomX, Qt and toolchain compatibility",
+      "qualified": false
+    },
+    {
+      "id": "linux-armhf",
+      "status": "investigate",
+      "notes": "RandomX, Qt and toolchain compatibility",
+      "qualified": false
+    },
+    {
+      "id": "linux-riscv64",
+      "status": "future",
+      "notes": "architecture feasibility",
+      "qualified": false
+    },
+    {
+      "id": "windows-x86_64",
+      "status": "planned-high",
+      "notes": "MinGW cross build and native runtime validation",
+      "qualified": false
+    },
+    {
+      "id": "windows-i686",
+      "status": "investigate",
+      "notes": "OS, RandomX and Qt compatibility",
+      "qualified": false
+    },
+    {
+      "id": "windows-arm64",
+      "status": "future",
+      "notes": "toolchain feasibility",
+      "qualified": false
+    },
+    {
+      "id": "macos-x86_64",
+      "status": "planned-high",
+      "notes": "SDK and signing feasibility",
+      "qualified": false
+    },
+    {
+      "id": "macos-arm64",
+      "status": "planned-high",
+      "notes": "SDK and signing feasibility",
+      "qualified": false
+    },
+    {
+      "id": "freebsd-x86_64",
+      "status": "future",
+      "notes": "native dependency feasibility",
+      "qualified": false
+    },
+    {
+      "id": "freebsd-arm64",
+      "status": "future",
+      "notes": "native dependency feasibility",
+      "qualified": false
+    }
+  ],
+  "linux_distribution_candidates": [
+    {
+      "name": "Ubuntu",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "Debian",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "Linux Mint",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "Fedora",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "Rocky Linux",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "AlmaLinux",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "Arch Linux",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "openSUSE",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "Raspberry Pi OS",
+      "status": "unverified",
+      "notes": "Test on applicable ARM architecture and hardware"
+    },
+    {
+      "name": "Manjaro",
+      "status": "unverified",
+      "notes": "Record exact version, architecture and runtime dependencies"
+    },
+    {
+      "name": "Alpine Linux",
+      "status": "unverified",
+      "notes": "Separate musl feasibility; do not assume glibc compatibility"
+    }
+  ],
+  "packaging_candidates": [
+    {
+      "family": "Linux",
+      "format": "tar.gz",
+      "status": "planned"
+    },
+    {
+      "family": "Debian-family",
+      "format": "deb",
+      "status": "planned"
+    },
+    {
+      "family": "RPM-family",
+      "format": "rpm",
+      "status": "planned"
+    },
+    {
+      "family": "Linux GUI",
+      "format": "AppImage",
+      "status": "planned"
+    },
+    {
+      "family": "Windows",
+      "format": "zip / exe installer",
+      "status": "planned"
+    },
+    {
+      "family": "macOS",
+      "format": "dmg",
+      "status": "planned"
+    }
+  ]
+}

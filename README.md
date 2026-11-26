@@ -19,6 +19,10 @@ Add `--execute` only on a dedicated development machine with a new workspace. It
 
 See [technical references](documentation/references.md).
 
+## Platform roadmap
+
+The [platform and distribution roadmap](documentation/platform-roadmap.md) records the original Wallet-Builder target families and additional modern candidates. Linux x86-64 is the only implemented experimental target; no platform or distribution is qualified. The [machine-readable matrix](platforms/matrix.json) is a planning inventory, not an executable target list.
+
 ## Modules
 
 - core: orchestration and fail-closed build lifecycle
