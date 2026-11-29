@@ -4,7 +4,7 @@ Shared cross-platform build, qualification and packaging infrastructure for the 
 
 **Status: experimental native Linux build foundation — not qualified.**
 
-Denzuve Transition Release 1 is the intended reference implementation. Subsequent adoption by the Aurzola (AUZV), Sestovi (SEZQ), Asveru (ASVR) and Duprezo (DPZE) projects requires independent qualification. No consensus, wallet, monetary policy or network activation changes are in scope.
+Denzuve Transition Release 1 is the intended reference implementation. Subsequent adoption by the Aurzola (AUZV), Sestovi (SEZQ), Asveru (ASVR) Duprezo (DPZE) and Numoneta (NUMT, separate revival) projects requires independent qualification. No consensus, wallet, monetary policy or network activation changes are in scope.
 
 ## Experimental usage
 
@@ -45,3 +45,5 @@ Reliability first, release second. The Golden Standard Handbook governs release 
 The public [Wallet-Builder](https://github.com/flyinghuman/Wallet-Builder) repository inspired the general automation concept; no external script code is incorporated. Use each project's qualified CMake and depends infrastructure, respecting upstream licences and attribution.
 
 MIT covers original builder code only; third-party components retain their own licences.
+
+**29 November 2026 — sixth currency proposal:** [Numoneta (NUMT)](https://github.com/Xnuva-Blockchain-Project/Numoneta) is the separate proposed revival of the historical AMLToken/ABTC precursor blockchain. Historical SHA256d, genesis, ledger, keys and ownership are preserved; modernisation, prospective RandomX and monetary changes require independent qualification and explicit approval. No production release or activation is implied; the existing five-currency priorities remain unchanged.
