@@ -47,3 +47,7 @@ The public [Wallet-Builder](https://github.com/flyinghuman/Wallet-Builder) repos
 MIT covers original builder code only; third-party components retain their own licences.
 
 **29 November 2026 — sixth currency proposal:** [Numoneta (NUMT)](https://github.com/Xnuva-Blockchain-Project/Numoneta) is the separate proposed revival of the historical AMLToken/ABTC precursor blockchain. Historical SHA256d, genesis, ledger, keys and ownership are preserved; modernisation, prospective RandomX and monetary changes require independent qualification and explicit approval. No production release or activation is implied; the existing five-currency priorities remain unchanged.
+
+## Universal installation module (experimental)
+
+The Linux per-user [installer foundation](documentation/universal-installer.md) and [Debian package builder](documentation/installer-qualification.md) are under development. Aurzola is the first profile. Application binaries are separate from wallet and chain data; no automatic launch, migration or mining.
